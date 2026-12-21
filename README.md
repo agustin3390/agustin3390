@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy [TU NOMBRE] 👋</h1>
+<h1 align="center">Hola, soy Agustìn Gerlero 👋</h1>
 
 <h3 align="center">Desarrollador Junior · Frontend / Full Stack</h3>
 
