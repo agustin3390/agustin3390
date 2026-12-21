@@ -3,7 +3,7 @@
 <h3 align="center">Desarrollador Junior · Frontend / Full Stack</h3>
 
 <p align="center">
-  Tecnicatura Universitaria en Programación · Buscando mi primera oportunidad laboral
+  Tecnicatura Universitaria en Programación de la UTN Rosario · Buscando mi primera oportunidad laboral
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de la Tecnicatura Universitaria en Programación y estoy buscando mi primera experiencia laboral como desarrollador Junior.
+Soy estudiante de la Tecnicatura Universitaria en Programación en UTN de Rosario y estoy buscando mi primera experiencia laboral como desarrollador Junior.
 Me gusta construir interfaces claras y aplicaciones web completas, y sigo aprendiendo con proyectos propios.
 
 - 🔭 Trabajo con **React**, **Node.js** y **Express**
