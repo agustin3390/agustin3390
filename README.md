@@ -49,23 +49,19 @@ Construyo aplicaciones web de punta a punta y sigo aprendiendo con proyectos pro
 
 ## 🚀 Proyectos destacados
 
-### 📌 [NOMBRE DEL PROYECTO 1]
-[Una frase sobre qué hace.]
+### 🎨 NQ Pinturas · Sitio web para una empresa real
+Sitio web de una fábrica de pinturas argentina, publicado en su hosting. Incluye catálogo de productos con fichas por categoría, buscador y filtros, ficha de cada producto, y un formulario de contacto con validación que envía las consultas por mail. Diseño responsivo, con menú para celular.
 
-`Tecnología` `Tecnología`
+`React` `JavaScript` `CSS` `PHP`
 
-[🔗 Ver código](https://github.com/agustin3390/REPO-1)
+[🔗 Ver código](https://github.com/agustin3390/nq-pinturas)
 
-### 📌 [NOMBRE DEL PROYECTO 2]
-[Una frase sobre qué hace.]
+### 📚 Biblioteca · Tienda de libros full stack
+Aplicación web de una biblioteca con carrito de compras, catálogo con búsqueda, filtro por género, orden y paginación, y página de detalle de cada libro. Los clientes pueden registrarse, comprar y ver sus pedidos. Tiene un panel de administración protegido con login para gestionar libros, stock y estados de pedido, con estadísticas en gráficos.
 
-`Tecnología` `Tecnología`
+`React` `Vite` `Node.js` `Express` `MySQL`
 
-[🔗 Ver código](https://github.com/agustin3390/REPO-2)
-
----
-
-## 📫 Contacto
+[🌐 Ver demo](https://sprightly-brigadeiros-bcfe50.netlify.app/) · [🔗 Código del front-end](https://github.com/agustin3390/Biblioteca) · [🔗 Código de la API](https://github.com/agustin3390/biblioteca-api)
 
 Estoy abierto a oportunidades como desarrollador Junior.
 Podés escribirme por [LinkedIn](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN) o a [TU-EMAIL@ejemplo.com](mailto:TU-EMAIL@ejemplo.com).
