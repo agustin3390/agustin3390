@@ -1,17 +1,15 @@
-<h1 align="center">Hola, soy Agustìn Gerlero 👋</h1>
+<h1 align="center">Hola, soy [TU NOMBRE] 👋</h1>
 
-<h3 align="center">Desarrollador Junior · Frontend / Full Stack</h3>
+<h3 align="center">Desarrollador Full Stack Junior</h3>
 
 <p align="center">
-  Tecnicatura Universitaria en Programación de la UTN Rosario · Buscando mi primera oportunidad laboral
+  Tecnicatura Universitaria en Programación · UTN Rosario<br>
+  Buscando mi primera oportunidad laboral
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://TU-PORTAFOLIO.com">
-    <img src="https://img.shields.io/badge/Portafolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
   </a>
   <a href="mailto:TU-EMAIL@ejemplo.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -22,11 +20,13 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de la Tecnicatura Universitaria en Programación en UTN de Rosario y estoy buscando mi primera experiencia laboral como desarrollador Junior.
-Me gusta construir interfaces claras y aplicaciones web completas, y sigo aprendiendo con proyectos propios.
+Estudio la Tecnicatura Universitaria en Programación en la UTN Rosario (3.er nivel) y busco mi primera experiencia laboral como desarrollador Full Stack Junior.
+Construyo aplicaciones web de punta a punta y sigo aprendiendo con proyectos propios.
 
-- 🔭 Trabajo con **React**, **Node.js** y **Express**
-- 🌱 Sigo profundizando en **bases de datos** (MySQL y MongoDB)
+- 🎓 Cursando el 3.er nivel de la tecnicatura en la **UTN Rosario**
+- 💻 Trabajo con **React**, **Node.js** y **Express**, con bases de datos en **MySQL** y **MongoDB**
+- 🐍 También programo en **C** y **Python**
+- 🌎 Inglés: 1 año de estudio
 - 🎯 Busco un equipo donde aportar, aprender y crecer
 
 ---
@@ -34,7 +34,7 @@ Me gusta construir interfaces claras y aplicaciones web completas, y sigo aprend
 ## 🛠️ Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,mysql,mongodb,git,github&perline=11" alt="Tecnologías" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,mysql,mongodb,c,py,git,github&perline=7" alt="Tecnologías" />
 </p>
 
 | Área | Tecnologías |
@@ -42,6 +42,7 @@ Me gusta construir interfaces claras y aplicaciones web completas, y sigo aprend
 | **Frontend** | HTML · CSS · JavaScript · React · Bootstrap |
 | **Backend** | Node.js · Express |
 | **Bases de datos** | MySQL · MongoDB |
+| **Otros lenguajes** | C · Python |
 | **Herramientas** | Git · GitHub |
 
 ---
@@ -49,18 +50,18 @@ Me gusta construir interfaces claras y aplicaciones web completas, y sigo aprend
 ## 🚀 Proyectos destacados
 
 ### 📌 [NOMBRE DEL PROYECTO 1]
-[Una frase sobre qué hace y para qué sirve.]
+[Una frase sobre qué hace.]
 
-`React` `Vite` `...`
+`Tecnología` `Tecnología`
 
-[🔗 Ver código](https://github.com/TU-USUARIO/REPO-1) · [🌐 Demo](https://URL-DEMO)
+[🔗 Ver código](https://github.com/agustin3390/REPO-1)
 
 ### 📌 [NOMBRE DEL PROYECTO 2]
-[Una frase sobre qué hace y para qué sirve.]
+[Una frase sobre qué hace.]
 
-`Node.js` `Express` `...`
+`Tecnología` `Tecnología`
 
-[🔗 Ver código](https://github.com/TU-USUARIO/REPO-2) · [🌐 Demo](https://URL-DEMO)
+[🔗 Ver código](https://github.com/agustin3390/REPO-2)
 
 ---
 
