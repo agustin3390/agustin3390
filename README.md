@@ -61,7 +61,7 @@ Aplicación web de una biblioteca con carrito de compras, catálogo con búsqued
 
 `React` `Vite` `Node.js` `Express` `MySQL`
 
-[🌐 Ver demo](https://sprightly-brigadeiros-bcfe50.netlify.app/) · [🔗 Código del front-end] · [🔗 Código de la API](https://github.com/agustin3390/biblioteca-api)
+[🌐 Ver demo](https://sprightly-brigadeiros-bcfe50.netlify.app/) · [🔗 Código del front-end](https://github.com/agustin3390/mi_biblioteca) · [🔗 Código de la API](https://github.com/agustin3390/biblioteca-api)
 
 Estoy abierto a oportunidades como desarrollador Junior.
 Podés escribirme por [LinkedIn](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN) o a [TU-EMAIL@ejemplo.com](mailto:TU-EMAIL@ejemplo.com).
